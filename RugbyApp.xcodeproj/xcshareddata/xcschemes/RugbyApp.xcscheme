@@ -17,6 +17,7 @@
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "1FCEC7D230AD129400B6CB7D"
                BuildableName = "RugbyApp.app"
+               BlueprintName = "RugbyApp"
                ReferencedContainer = "container:RugbyApp.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -46,6 +47,7 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "1FCEC7D230AD129400B6CB7D"
             BuildableName = "RugbyApp.app"
+            BlueprintName = "RugbyApp"
             ReferencedContainer = "container:RugbyApp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -62,6 +64,7 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "1FCEC7D230AD129400B6CB7D"
             BuildableName = "RugbyApp.app"
+            BlueprintName = "RugbyApp"
             ReferencedContainer = "container:RugbyApp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>

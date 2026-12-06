@@ -13,13 +13,20 @@ struct MatchRowView: View {
     var body: some View {
         VStack(spacing: 0) {
             HStack {
-                Text("2 тур") // В будущем добавите в модель Match
+                Text(match.round)
                     .font(.caption)
                     .foregroundStyle(.white.opacity(0.7))
                 
                 Spacer()
                 
-                Text("20.03 | 17:00") // В будущем берем из match.date
+                Text(match.date.formatted(
+                    Date.FormatStyle()
+                        .locale(Locale(identifier:"ru-RU"))
+                        .day()
+                        .month(.twoDigits)
+                        .hour()
+                        .minute()
+                ))
                     .font(.caption)
                     .foregroundStyle(.white.opacity(0.7))
             }
@@ -35,7 +42,9 @@ struct MatchRowView: View {
                         .foregroundStyle(.white)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                Text("\(match.homeScore) : \(match.awayScore)")
+                let homeScore = match.homeScore.map { String($0) } ?? "—"
+                let awayScore = match.awayScore.map { String($0) } ?? "—"
+                Text("\(homeScore) : \(awayScore)")
                     .foregroundStyle(.white)
                     .font(.system(size: 24, weight: .semibold))
                     .multilineTextAlignment(.center)

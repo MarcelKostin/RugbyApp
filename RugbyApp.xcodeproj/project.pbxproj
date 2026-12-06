@@ -6,8 +6,16 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1FD4D42A30C21FF100F6FE27 /* SwiftSoup in Frameworks */ = {isa = PBXBuildFile; productRef = 1FD4D42930C21FF100F6FE27 /* SwiftSoup */; };
+		1FD4D42C30C21FF100F6FE27 /* SwiftSoupProfile in Frameworks */ = {isa = PBXBuildFile; productRef = 1FD4D42B30C21FF100F6FE27 /* SwiftSoupProfile */; };
+		1FD4D42F30C2225A00F6FE27 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1FD4D42E30C2225A00F6FE27 /* FirebaseCore */; };
+		1FD4D43130C2225A00F6FE27 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 1FD4D43030C2225A00F6FE27 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		1FCEC7D330AD129400B6CB7D /* RugbyApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RugbyApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FFA2DA530C0443D0027F32E /* RugbyParserDemo.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = RugbyParserDemo.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -22,16 +30,29 @@
 		1FCEC7D030AD129400B6CB7D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				1FD4D42A30C21FF100F6FE27 /* SwiftSoup in Frameworks */,
+				1FD4D43130C2225A00F6FE27 /* FirebaseFirestore in Frameworks */,
+				1FD4D42F30C2225A00F6FE27 /* FirebaseCore in Frameworks */,
+				1FD4D42C30C21FF100F6FE27 /* SwiftSoupProfile in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1F94AB7B30C1F23600052A2A /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				1FFA2DA530C0443D0027F32E /* RugbyParserDemo.xcodeproj */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
 		1FCEC7CA30AD129400B6CB7D = {
 			isa = PBXGroup;
 			children = (
 				1FCEC7D530AD129400B6CB7D /* RugbyApp */,
 				1FCEC7D430AD129400B6CB7D /* Products */,
+				1F94AB7B30C1F23600052A2A /* Recovered References */,
 			);
 			sourceTree = "<group>";
 		};
@@ -39,6 +60,13 @@
 			isa = PBXGroup;
 			children = (
 				1FCEC7D330AD129400B6CB7D /* RugbyApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1FFA2DA730C0443D0027F32E /* Products */ = {
+			isa = PBXGroup;
+			children = (
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -60,6 +88,12 @@
 				1FCEC7D530AD129400B6CB7D /* RugbyApp */,
 			);
 			name = RugbyApp;
+			packageProductDependencies = (
+				1FD4D42930C21FF100F6FE27 /* SwiftSoup */,
+				1FD4D42B30C21FF100F6FE27 /* SwiftSoupProfile */,
+				1FD4D42E30C2225A00F6FE27 /* FirebaseCore */,
+				1FD4D43030C2225A00F6FE27 /* FirebaseFirestore */,
+			);
 			productName = RugbyApp;
 			productReference = 1FCEC7D330AD129400B6CB7D /* RugbyApp.app */;
 			productType = "com.apple.product-type.application";
@@ -90,10 +124,18 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				9FF3B8DB30B4F54600C09714 /* XCRemoteSwiftPackageReference "swift-corelibs-foundation" */,
+				1FD4D42830C21FF100F6FE27 /* XCRemoteSwiftPackageReference "SwiftSoup" */,
+				1FD4D42D30C2225A00F6FE27 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1FCEC7D430AD129400B6CB7D /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 1FFA2DA730C0443D0027F32E /* Products */;
+					ProjectRef = 1FFA2DA530C0443D0027F32E /* RugbyParserDemo.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				1FCEC7D230AD129400B6CB7D /* RugbyApp */,
@@ -244,6 +286,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2DT9PQ4SMD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -276,6 +319,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2DT9PQ4SMD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -323,15 +367,54 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		1FD4D42830C21FF100F6FE27 /* XCRemoteSwiftPackageReference "SwiftSoup" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/scinfu/SwiftSoup.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.14.5;
+			};
+		};
+		1FD4D42D30C2225A00F6FE27 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.2.0;
+			};
+		};
 		9FF3B8DB30B4F54600C09714 /* XCRemoteSwiftPackageReference "swift-corelibs-foundation" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/swiftlang/swift-corelibs-foundation";
 			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 1.0.0;
+				branch = main;
+				kind = branch;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1FD4D42930C21FF100F6FE27 /* SwiftSoup */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FD4D42830C21FF100F6FE27 /* XCRemoteSwiftPackageReference "SwiftSoup" */;
+			productName = SwiftSoup;
+		};
+		1FD4D42B30C21FF100F6FE27 /* SwiftSoupProfile */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FD4D42830C21FF100F6FE27 /* XCRemoteSwiftPackageReference "SwiftSoup" */;
+			productName = SwiftSoupProfile;
+		};
+		1FD4D42E30C2225A00F6FE27 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FD4D42D30C2225A00F6FE27 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		1FD4D43030C2225A00F6FE27 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FD4D42D30C2225A00F6FE27 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1FCEC7CB30AD129400B6CB7D /* Project object */;
 	validationLevel = 1;

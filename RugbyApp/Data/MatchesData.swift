@@ -7,47 +7,16 @@
 import Foundation
 
 struct MatchesData {
-    static let dinamo = Team(name: "ДИН", photo: "Dinamo")
-    static let strela = Team(name: "СТР", photo: "Strela-Ak-Bars")
-    static let enisej = Team(name: "ЕНИ", photo: "Enisej")
-    static let krasnyjYar = Team(name: "КрЯР", photo: "Krasnyj-Yar")
-    static let kuban = Team(name: "КУБ", photo: "Kuban")
-    static let vva = Team(name: "ВВА", photo: "Vva")
-    static let lipeck = Team(name: "ЛИП", photo: "Lipeck")
-    static let rog = Team(name: "ТАГ", photo: "Rog")
-    static let zastava = Team(name: "ЗАС", photo: "Zastava")
-    static let shtorm = Team(name: "БШ", photo: "Shtorm")
+    static let dinamo = Team(id: "dinamo", name: "ДИН", photo: "Dinamo")
+    static let strela = Team(id: "strela", name: "СТР", photo: "Strela-Ak-Bars")
+    static let enisej = Team(id: "enisej", name: "ЕНИ", photo: "Enisej")
+    static let krasnyjYar = Team(id: "krasijyar", name: "КЯ", photo: "Krasnyj-Yar")
+    static let kuban = Team(id: "kuban", name: "КУБ", photo: "Kuban")
+    static let vva = Team(id: "vva", name: "ВВА", photo: "Vva")
+    static let lipeck = Team(id: "lipeck", name: "ЛИП", photo: "Lipeck")
+    static let rog = Team(id: "taganrog", name: "ТАГ", photo: "Rog")
+    static let zastava = Team(id: "zastava", name: "ЗАС", photo: "Zastava")
+    static let shtorm = Team(id: "shtorm", name: "БШ", photo: "Shtorm")
+    static let lokomotiv = Team(id: "lokomotiv", name: "ЛОК", photo: "Lokomotiv")
     
-    static let matches = [
-        Match(homeTeam: dinamo,
-              awayTeam: strela,
-              homeScore: 30,
-              awayScore: 24,
-              date: .now,
-              tournament: "Чемпионат России по Регби-7"),
-        Match(homeTeam: enisej,
-              awayTeam: krasnyjYar,
-              homeScore: 0,
-              awayScore: 20,
-              date: .now,
-              tournament: "Чемпионат России по Регби-7"),
-        Match(homeTeam: kuban,
-              awayTeam: vva,
-              homeScore: 10,
-              awayScore: 10,
-              date: .now,
-              tournament: "Чемпионат России по Регби-7"),
-        Match(homeTeam: lipeck,
-              awayTeam: zastava,
-              homeScore: 5,
-              awayScore: 33,
-              date: .now,
-              tournament: "Чемпионат России по Регби-7"),
-        Match(homeTeam: rog,
-              awayTeam: shtorm,
-              homeScore: 12,
-              awayScore: 5,
-              date: .now,
-              tournament: "Чемпионат России по Регби-7"),
-    ]
 }

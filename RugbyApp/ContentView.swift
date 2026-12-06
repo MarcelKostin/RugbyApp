@@ -18,7 +18,7 @@ struct ContentView: View {
                     .tabItem {
                     Label("Новости", systemImage: "newspaper.fill")
                                 }
-                MatchListView(matches: MatchesData.matches)
+                MatchListView()
                     .tabItem {
                         Label("Матчи", systemImage: "sportscourt.fill")
                     }
